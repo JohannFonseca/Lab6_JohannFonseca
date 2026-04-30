@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 6 | Gestor de Tareas Premium</title>
+    <meta name="description" content="Una aplicación de lista de tareas moderna, modular y persistente desarrollada con JavaScript puro.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Mis Tareas</h1>
+            <p class="subtitle">Organiza tu día con estilo</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <input type="text" id="taskInput" placeholder="¿Qué necesitas hacer hoy?" aria-label="Nueva tarea">
+                <button id="addTaskBtn" class="btn-primary">
+                    <span class="icon">+</span>
+                    <span>Agregar</span>
+                </button>
+            </div>
+
+            <div class="list-section">
+                <ul id="taskList" class="task-list">
+                    <!-- Tareas se cargarán dinámicamente -->
+                </ul>
+            </div>
+        </main>
+
+        <footer>
+            <div class="stats">
+                <span id="pendingCount">0</span> tareas pendientes
+            </div>
+            <div class="actions">
+                <!-- Espacio para futuras acciones como limpiar completadas -->
+            </div>
+        </footer>
+    </div>
+
+    <!-- Toast Notification System -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
